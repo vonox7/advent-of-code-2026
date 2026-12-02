@@ -26,15 +26,3 @@ fun main() {
     part1(input).println()
     part2(input).println()
 }
-
-fun mainGolfcoder() {
-    val colors = "roygbv".repeat(10000)
-    var index = 0
-    readln()
-        .toCharArray()
-        .sortedBy { "rvbgyo".indexOf(it) }
-        .forEach {
-            index = colors.indexOf(it, index + 1)
-        }
-    println(index)
-}
